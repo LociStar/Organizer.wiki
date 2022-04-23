@@ -193,7 +193,7 @@ By default, Shadbot will send messages in english.
 **Usage**  
 You can change default language by executing:
 `/setting language <language>`  
-- `<language>` is either `french` or `english`
+- `<language>` is either `german` or `english`
 
 **Example**  
-`/setting language french`
+`/setting language english`
