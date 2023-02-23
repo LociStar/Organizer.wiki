@@ -1,8 +1,8 @@
 | _**Name**_          | _**Description**_                               | _**More explanations**_      |
 | ------------------- | ----------------------------------------------- | ---------------------------- |
 | nsfw                | Manage current channel's NSFW state             | [Link](#nsfw)                |
-| allowed_channels    | Manage channel(s) in which Shadbot can interact | [Link](#allowed_channels)    |
-| allowed_roles       | Manage role(s) that can interact with Shadbot   | [Link](#allowed_roles)       |
+| allowed_channels    | Manage channel(s) in which Organizer can interact | [Link](#allowed_channels)    |
+| allowed_roles       | Manage role(s) that can interact with Organizer | [Link](#allowed_roles)       |
 | blacklist           | Manage blacklisted command(s)                   | [Link](#blacklist)           |
 | auto_messages       | Manage auto-message(s) on user join/leave       | [Link](#auto_messages)       |
 | auto_roles          | Manage auto assigned role(s)                    | [Link](#auto_roles)          |
@@ -29,13 +29,13 @@ You can change the current channel's NSFW state by executing
 
 # allowed_channels
 
-Manage channel(s) in which Shadbot can interact.
+Manage channel(s) in which Organizer can interact.
 
 **Default**  
-By default, all channels where Shadbot has the `View channel` and `Send message` permissions are allowed.
+By default, all channels where Organizer has the `View channel` and `Send message` permissions are allowed.
 
 **Usage**  
-You can restrict Shadbot to one or several channels by executing  
+You can restrict Organizer to one or several channels by executing  
 `/setting allowed_channels <action> <#channel(s)>`
 
 - `<action>` is either `add` to add an allowed channel or `remove` to remove an allowed channel
@@ -48,16 +48,16 @@ You can restrict Shadbot to one or several channels by executing
 
 # allowed_roles
 
-Manage role(s) that can interact with Shadbot.
+Manage role(s) that can interact with Organizer.
 
 **Default**  
-By default, all roles can interact with Shadbot.
+By default, all roles can interact with Organizer.
 
 **Restrictions**  
-Server's owner and administrators will always be able to interact with Shadbot no matter this setting.
+Server's owner and administrators will always be able to interact with Organizer no matter this setting.
 
 **Usage**  
-You can restrict Shadbot's interactions with one or several roles by executing  
+You can restrict Organizer's interactions with one or several roles by executing  
 `/setting allowed_roles <action> <role(s)>`
 
 - `<action>` is either `add` to add an allowed role or `remove` to remove an allowed role
@@ -97,7 +97,7 @@ You can blacklist one or several commands by executing
 Manage auto-message(s) on user join/leave.
 
 **Default**  
-By default, Shadbot will not send any auto-messages.
+By default, Organizer will not send any auto-messages.
 
 **Usage**  
 You can enable / disable auto-messages by executing  
@@ -124,10 +124,10 @@ When defining a `value` for `join_message` or `leave_message`, you can add some 
 Manage auto assigned role(s).
 
 **Default**  
-By default, Shadbot will not assign any role automatically.
+By default, Organizer will not assign any role automatically.
 
 **Restrictions**  
-Shadbot will not be able to add role(s) higher or at the same level in the role hierarchy than it.
+Organizer will not be able to add role(s) higher or at the same level in the role hierarchy than it.
 
 **Usage**  
 You can automatically attribute role(s) to new comers by executing  
@@ -188,7 +188,7 @@ You can restrict commands to a specific roles by executing:
 Manage default server language.
 
 **Default**  
-By default, Shadbot will send messages in english.  
+By default, Organizer will send messages in english.  
 
 **Usage**  
 You can change default language by executing:
